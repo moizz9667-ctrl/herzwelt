@@ -18,27 +18,14 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
 </div>
 </div>
 
-<div class="lang-tabs" style="display:flex;gap:.5rem;margin:1.5rem 1rem .5rem;flex-wrap:wrap;">
-  <button class="lang-tab active" data-lang="all" onclick="filterLang('all',this)">🌍 Alle</button>
-  <button class="lang-tab" data-lang="de" onclick="filterLang('de',this)">🇩🇪 Deutsch</button>
-  <button class="lang-tab" data-lang="es" onclick="filterLang('es',this)">🇪🇸 Español</button>
-</div>
-
-<style>
-.lang-tab{background:#f1f5f9;border:none;border-radius:2rem;padding:.5rem 1.2rem;font-size:.9rem;font-weight:600;cursor:pointer;color:#555;transition:background .2s,color .2s;}
-.lang-tab.active{background:var(--accent,#1a56db);color:#fff;}
-.story-card[data-lang]{transition:opacity .2s;}
-.story-card[data-lang].hidden{display:none;}
-</style>
-
 <div class="section-head">
-  <h2 id="section-title">Alle Geschichten</h2>
+  <h2>🇪🇸 Historias en Español</h2>
   <div class="section-line"></div>
 </div>
 
-<div class="cards-wrap" style="margin-bottom:3rem;">
+<div class="cards-wrap" style="margin-bottom:2rem;">
   <div class="cards-grid">
-    <a class="story-card" data-lang="es" href="/espanol/camila-y-catalina/">
+    <a class="story-card" href="/espanol/camila-y-catalina/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/camila-catalina-hero.webp" alt="Catalina confronta a Camila en la cocina de la hacienda" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familia</span><span class="meta-txt">1. Dez. · 8 Min.</span></div>
@@ -47,7 +34,17 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Leer historia →</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/lukas-und-der-wolfskopf/">
+  </div>
+</div>
+
+<div class="section-head">
+  <h2>🇩🇪 Deutsche Geschichten</h2>
+  <div class="section-line"></div>
+</div>
+
+<div class="cards-wrap" style="margin-bottom:3rem;">
+  <div class="cards-grid">
+    <a class="story-card" href="/geschichten/lukas-und-der-wolfskopf/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/lukas-wolfskopf-hero.webp" alt="Kevin bringt Lukas im Rollstuhl zu Fall, Frau Hartmann schaut streng" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">1. Dez. · 8 Min.</span></div>
@@ -56,7 +53,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen →</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/sophie-und-kurt/">
+    <a class="story-card" href="/geschichten/sophie-und-kurt/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/sophie-und-kurt-hero.webp" alt="Kurt im Arbeitsoverall hält Anzug, Sophie im Ballkleid zeigt auf ihn, Luca schaut zu" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">1. Dez. · 8 Min.</span></div>
@@ -65,7 +62,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen →</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/lea-und-uwe/">
+    <a class="story-card" href="/geschichten/lea-und-uwe/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/lea-und-uwe-hero.webp" alt="Uwe Krüger steht mit Einladungskarte am Eingang des Abiballs" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">1. Dez. · 8 Min.</span></div>
@@ -74,7 +71,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/hilde-und-martha/">
+    <a class="story-card" href="/geschichten/hilde-und-martha/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/hilde-martha-hero.webp" alt="Sabine fährt die Pflegekraft Martha in der Küche scharf an" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 7 Min.</span></div>
@@ -83,7 +80,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/lukas-und-die-baeckerei/">
+    <a class="story-card" href="/geschichten/lukas-und-die-baeckerei/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/lukas-baeckerei-hero.webp" alt="Renate weist Bäcker Lukas herablassend ab, Anna steht daneben" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">30. Nov. · 8 Min.</span></div>
@@ -92,7 +89,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/krause-und-der-supermarkt/">
+    <a class="story-card" href="/geschichten/krause-und-der-supermarkt/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/krause-supermarkt-hero.webp" alt="Filialleiter Krause schüttet die Babymilch auf den Supermarktboden" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 7 Min.</span></div>
@@ -101,7 +98,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/heinrich-und-die-apotheke/">
+    <a class="story-card" href="/geschichten/heinrich-und-die-apotheke/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/heinrich-apotheke-hero.webp" alt="Herr Krause verweigert der Mutter den Fiebersaft in der verschneiten Apotheke" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 7 Min.</span></div>
@@ -110,7 +107,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/marco-und-der-vater/">
+    <a class="story-card" href="/geschichten/marco-und-der-vater/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/marco-vater-hero.webp" alt="Chef Marco überschüttet Putzfrau Ingrid im Hinterhof mit Milch" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">30. Nov. · 7 Min.</span></div>
@@ -119,7 +116,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/bruno-und-der-alte-mann/">
+    <a class="story-card" href="/geschichten/bruno-und-der-alte-mann/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/bruno-alter-mann-hero.webp" alt="Alter Mann kniet im Herbstpark neben dem Schäferhund Bruno" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 7 Min.</span></div>
@@ -128,7 +125,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/krueger-und-jonas/">
+    <a class="story-card" href="/geschichten/krueger-und-jonas/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/krueger-jonas-hero.webp" alt="Krüger reißt Jonas in der Lagerhalle die Mütze vom Kopf" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 7 Min.</span></div>
@@ -137,7 +134,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/vogt-und-die-putzfrau/">
+    <a class="story-card" href="/geschichten/vogt-und-die-putzfrau/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/vogt-putzfrau-hero.webp" alt="Herr Vogt kippt einer Reinigungskraft den Eimer über den Kopf im Büro" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 7 Min.</span></div>
@@ -146,7 +143,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/heinz-und-der-kuehlschrank/">
+    <a class="story-card" href="/geschichten/heinz-und-der-kuehlschrank/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/heinz-kuehlschrank-hero.webp" alt="Sabine vor dem abgesperrten Kühlschrank, Heinz bittet verzweifelt um Essen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">30. Nov. · 8 Min.</span></div>
@@ -155,7 +152,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/paul-und-das-weingut/">
+    <a class="story-card" href="/geschichten/paul-und-das-weingut/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/paul-weingut-hero.webp" alt="Lena und Paul vor den Reben, Vanessa tritt spöttisch auf sie zu" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 8 Min.</span></div>
@@ -164,7 +161,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/ben-und-die-schulkantine/">
+    <a class="story-card" href="/geschichten/ben-und-die-schulkantine/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/ben-schulkantine-hero.webp" alt="Kleiner Ben vor dem zertretenem Essen auf dem Kantinenboden" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 8 Min.</span></div>
@@ -173,7 +170,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/jana-und-das-restaurant/">
+    <a class="story-card" href="/geschichten/jana-und-das-restaurant/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/jana-restaurant-hero.webp" alt="Jana in Schürze an der Spüle, Markus und Vanessa treten herablassend in die Küche" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">30. Nov. · 8 Min.</span></div>
@@ -182,7 +179,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/papa-die-brauerei-ist-verkauft/">
+    <a class="story-card" href="/geschichten/papa-die-brauerei-ist-verkauft/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/papa-brauerei-hero.webp" alt="Betagter Vater sitzt auf der Bettkante, Sohn und Frau stehen herablassend hinter ihm" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">29. Nov. · 6 Min.</span></div>
@@ -191,7 +188,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/stefan-und-das-haus-des-vaters/">
+    <a class="story-card" href="/geschichten/stefan-und-das-haus-des-vaters/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/stefan-haus-hero.webp" alt="Betagter Vater mit Gehstock und altem Koffer steht im Herbstregen vor dem Backsteingebäude, Stefan daneben" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">29. Nov. · 7 Min.</span></div>
@@ -200,7 +197,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/die-blinde-gruenderin/">
+    <a class="story-card" href="/geschichten/die-blinde-gruenderin/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/blinde-gruenderin-hero.webp" alt="Blinde Seniorin mit Führhund und Blindenstock vor der Bustür" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 6 Min.</span></div>
@@ -209,7 +206,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-gruender-im-schnee/">
+    <a class="story-card" href="/geschichten/der-gruender-im-schnee/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/gruender-schnee-hero.webp" alt="Alter Mann im Rollstuhl mit Trachtenhut im Schnee vor dem Linienbus" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 6 Min.</span></div>
@@ -218,7 +215,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/rosa-huber-und-der-verkaeufer/">
+    <a class="story-card" href="/geschichten/rosa-huber-und-der-verkaeufer/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/rosa-huber-hero.webp" alt="Alte Landwirtin Rosa mit Kopftuch und Gummistiefeln steht vor Lkw-Verkäufer Meyer in der Nutzfahrzeug-Halle" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 9 Min.</span></div>
@@ -227,7 +224,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/tobias-und-meister-hartmann/">
+    <a class="story-card" href="/geschichten/tobias-und-meister-hartmann/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/tobias-hartmann-hero.webp" alt="Alter Mann mit weißem Bart und dunklem Mantel steht am Bäckereitresen und bittet leise um Brot" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 8 Min.</span></div>
@@ -236,7 +233,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/enzo-und-matheus-im-lager/">
+    <a class="story-card" href="/geschichten/enzo-und-matheus-im-lager/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/enzo-hero.webp" alt="Enzo und seine Frau in der Küche, sie füllt zwei Portionen Essen in Plastikdosen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">29. Nov. · 8 Min.</span></div>
@@ -245,7 +242,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/matthias-und-der-betrug-im-lager/">
+    <a class="story-card" href="/geschichten/matthias-und-der-betrug-im-lager/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/matthias-hero.webp" alt="Lagerleiter konfrontiert Mitarbeiter in der Lagerhalle mit erhobenem Zeigefinger" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 9 Min.</span></div>
@@ -254,7 +251,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-bauarbeiter-und-das-festessen/">
+    <a class="story-card" href="/geschichten/der-bauarbeiter-und-das-festessen/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/bauarbeiter-festessen-hero.webp" alt="Bauarbeiter in Arbeitskleidung steht fassungslos vor dem reich gedeckten Tisch" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 8 Min.</span></div>
@@ -263,7 +260,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/karin-und-die-firmenfeier/">
+    <a class="story-card" href="/geschichten/karin-und-die-firmenfeier/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/karin-hero.webp" alt="Karin am Herd, Onofre baut sich neben ihr auf und mustert sie abwertend" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 8 Min.</span></div>
@@ -272,7 +269,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/anna-lucia-und-die-firmenfeier/">
+    <a class="story-card" href="/geschichten/anna-lucia-und-die-firmenfeier/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/anna-lucia-hero.webp" alt="Anna Lucia hält entschlossen ein funkelndes Abendkleid vor dem Spiegel" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 8 Min.</span></div>
@@ -281,7 +278,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/onofre-und-die-firmenfeier/">
+    <a class="story-card" href="/geschichten/onofre-und-die-firmenfeier/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/onofre-hero.webp" alt="Onofre und seine Frau auf der Firmenfeier, der Chef tritt heran" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">29. Nov. · 9 Min.</span></div>
@@ -290,7 +287,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/lukas-und-die-apotheke/">
+    <a class="story-card" href="/geschichten/lukas-und-die-apotheke/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/apotheke-hero.webp" alt="Lukas in Lieferjacke mit Rezept neben elegantem Herrn in der Apotheke" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">28. Nov. · 7 Min.</span></div>
@@ -299,7 +296,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-bauarbeiter-und-die-blumen/">
+    <a class="story-card" href="/geschichten/der-bauarbeiter-und-die-blumen/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/bauarbeiter-hero.webp" alt="Junger Bauarbeiter mit Sonnenblumen neben eleganter Dame am Blumenstand" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">28. Nov. · 7 Min.</span></div>
@@ -308,7 +305,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/lukas-und-der-koffer/">
+    <a class="story-card" href="/geschichten/lukas-und-der-koffer/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/lukas-hero.webp" alt="Lukas mit altem Koffer sitzt neben eleganter Dame in der Flughafenabflughalle" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">28. Nov. · 7 Min.</span></div>
@@ -317,7 +314,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/ralf-und-die-visitenkarte/">
+    <a class="story-card" href="/geschichten/ralf-und-die-visitenkarte/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/ralf-hero.webp" alt="Frau reicht Ralf am Restauranttresen eine Visitenkarte" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">28. Nov. · 8 Min.</span></div>
@@ -326,7 +323,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/jonas-und-das-hoergeraet/">
+    <a class="story-card" href="/geschichten/jonas-und-das-hoergeraet/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/jonas-hero.webp" alt="Jonas in Warnweste sitzt neben eleganter Dame im Waschsalon" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">28. Nov. · 8 Min.</span></div>
@@ -335,7 +332,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/ernst-und-der-hobel/">
+    <a class="story-card" href="/geschichten/ernst-und-der-hobel/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/ernst-hero.webp" alt="Ernst Reuter in der Tischlerei mit seinem alten Handhobel" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">28. Nov. · 11 Min.</span></div>
@@ -344,7 +341,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-junge-an-der-haltestelle/">
+    <a class="story-card" href="/geschichten/der-junge-an-der-haltestelle/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/haltestelle-hero.webp" alt="Junger Mann in dünner Jeansjacke und ältere Dame auf verschneiter Straßenbahnhaltestelle" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Familie</span><span class="meta-txt">28. Nov. · 8 Min.</span></div>
@@ -353,7 +350,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/anna-und-die-baeckerei/">
+    <a class="story-card" href="/geschichten/anna-und-die-baeckerei/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/anna-hero.webp" alt="Anna am Münchner Marktstand reicht der alten Frau ein frisches Brötchen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">28. Nov. · 10 Min.</span></div>
@@ -362,7 +359,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/hannes-und-der-hof/">
+    <a class="story-card" href="/geschichten/hannes-und-der-hof/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/hannes-hero.webp" alt="Hannes und Klara stehen der Familie Albrecht gegenüber" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">28. Nov. · 12 Min.</span></div>
@@ -371,7 +368,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/leonard-und-der-kassentest/">
+    <a class="story-card" href="/geschichten/leonard-und-der-kassentest/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/mira-hero.webp" alt="Mira hält das Kartenterminal am Seetisch, während Leonard und seine Freundin reagieren" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Charakter</span><span class="meta-txt">28. Nov. · 12 Min.</span></div>
@@ -380,7 +377,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/martin-und-die-schreinerwerkstatt/">
+    <a class="story-card" href="/geschichten/martin-und-die-schreinerwerkstatt/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/schreiner-hero.webp" alt="Martin steht in seiner Holzwerkstatt mit Schreinerschürze und enttäuschtem Blick" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">28. Nov. · 11 Min.</span></div>
@@ -389,7 +386,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/falkenberg-und-das-traktorhaus/">
+    <a class="story-card" href="/geschichten/falkenberg-und-das-traktorhaus/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/traktor-hero.webp" alt="Jonas stellt sich schützend vor den alten Heinrich Falkenberg in der Landmaschinen-Halle" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Anstand</span><span class="meta-txt">28. Nov. · 12 Min.</span></div>
@@ -398,7 +395,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/walter-und-das-moselweingut/">
+    <a class="story-card" href="/geschichten/walter-und-das-moselweingut/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/moselwein-hero.webp" alt="Walter sitzt ruhig im Sessel des Heimzimmers – während Martin und Katrin mit einem falschen Lächeln vor ihm stehen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Weisheit</span><span class="meta-txt">27. Nov. · 15 Min.</span></div>
@@ -407,7 +404,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/friedrich-und-der-weihnachtstisch/">
+    <a class="story-card" href="/geschichten/friedrich-und-der-weihnachtstisch/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/friedrich-hero.webp" alt="Friedrich sitzt allein am festlich gedeckten Tisch – während sein Sohn Markus ungeduldig auf die Uhr blickt" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Dankbarkeit</span><span class="meta-txt">27. Nov. · 12 Min.</span></div>
@@ -416,7 +413,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/brinkmann-und-die-bankberaterin/">
+    <a class="story-card" href="/geschichten/brinkmann-und-die-bankberaterin/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/brinkmann-hero.webp" alt="Herr Brinkmann mit Gehstock und Schiebermütze versucht am Bankschalter zu unterschreiben – während Frau Krüger ihn kalt abweist" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Zivilcourage</span><span class="meta-txt">27. Nov. · 13 Min.</span></div>
@@ -425,7 +422,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/karl-und-das-autohaus/">
+    <a class="story-card" href="/geschichten/karl-und-das-autohaus/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/karl-hero.webp" alt="Älterer Mann Karl mit Schiebermütze und Arbeitsjacke steht vor dem silbergrauen Oldtimer im Stuttgarter Autohaus" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Handwerk</span><span class="meta-txt">27. Nov. · 10 Min.</span></div>
@@ -434,7 +431,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/hinrichsen-und-das-lokal/">
+    <a class="story-card" href="/geschichten/hinrichsen-und-das-lokal/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/hinrichsen-hero.webp" alt="Älterer Mann im gelben Regenmantel steht höflich am Empfangspult des Edelrestaurants in der Hamburger Speicherstadt" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Anstand</span><span class="meta-txt">27. Nov. · 15 Min.</span></div>
@@ -443,7 +440,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/falkenberg-und-die-niederlassung/">
+    <a class="story-card" href="/geschichten/falkenberg-und-die-niederlassung/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/falkenberg-hero.webp" alt="Filialleiter Keller weist den älteren Mann in abgetragener Jacke spöttisch aus der Traktorhalle" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Charakter</span><span class="meta-txt">27. Nov. · 17 Min.</span></div>
@@ -452,7 +449,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/dieter-und-das-franzbroetchen/">
+    <a class="story-card" href="/geschichten/dieter-und-das-franzbroetchen/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/dieter2-hero.webp" alt="Bäcker Dieter reicht einer älteren Frau im Regen ein frisches Franzbrötchen – obwohl morgen die Miete fällig ist" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Güte</span><span class="meta-txt">27. Nov. · 17 Min.</span></div>
@@ -461,7 +458,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/gerda-und-das-testament/">
+    <a class="story-card" href="/geschichten/gerda-und-das-testament/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/gerda-hero.webp" alt="Gerda sitzt aufrecht am Fenster und greift zum Telefon – während ihre Kinder das Zimmer verlassen haben" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">27. Nov. · 17 Min.</span></div>
@@ -470,7 +467,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/hildegard-und-die-manufaktur/">
+    <a class="story-card" href="/geschichten/hildegard-und-die-manufaktur/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/hildegard-hero.webp" alt="Hildegard steht aufrecht auf ihren Holzstock gestützt in ihrer Werkstatt – Oliver und Sandra erstarren" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Erbe</span><span class="meta-txt">27. Nov. · 17 Min.</span></div>
@@ -479,7 +476,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/gertrud-und-der-bus/">
+    <a class="story-card" href="/geschichten/gertrud-und-der-bus/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/gertrud-hero.webp" alt="Im Herbstnebel sitzt Gertrud im Rollstuhl – der Busfahrer schaut mürrisch auf sie herab" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Respekt</span><span class="meta-txt">27. Nov. · 17 Min.</span></div>
@@ -488,7 +485,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/heinrich-und-die-werkstatt/">
+    <a class="story-card" href="/geschichten/heinrich-und-die-werkstatt/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/heinrich-hero.webp" alt="Heinrich steht allein im Foyer der Seniorenresidenz – während seine Kinder den Verkauf seiner Werkstatt feiern" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Weisheit</span><span class="meta-txt">27. Nov. · 17 Min.</span></div>
@@ -497,7 +494,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/walter-und-die-matratze/">
+    <a class="story-card" href="/geschichten/walter-und-die-matratze/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/walter-hero.webp" alt="Gerd lehnt höhnisch über die Matratze – Walter blickt ihm ohne Angst in die Augen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Stärke</span><span class="meta-txt">27. Nov. · 17 Min.</span></div>
@@ -506,7 +503,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/anton-und-die-hauptanlage/">
+    <a class="story-card" href="/geschichten/anton-und-die-hauptanlage/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/anton-hero.webp" alt="Anton legt seinen Dienstausweis auf die Werkbank – das rote Warnlicht blinkt über der Hauptmaschine" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Würde</span><span class="meta-txt">26. Nov. · 17 Min.</span></div>
@@ -515,7 +512,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/thomas-und-die-lohnabrechnung/">
+    <a class="story-card" href="/geschichten/thomas-und-die-lohnabrechnung/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/thomas-hero.webp" alt="Thomas hält die Lohnabrechnung hoch – mitten im Supermarktgang, vor allen Kollegen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Mut</span><span class="meta-txt">26. Nov. · 17 Min.</span></div>
@@ -524,7 +521,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/miriam-und-die-diamantkette/">
+    <a class="story-card" href="/geschichten/miriam-und-die-diamantkette/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/miriam-hero.webp" alt="Miriam und Aylin teilen ihren Eintopf im Grandhotel Alsterkrone" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Treue</span><span class="meta-txt">26. Nov. · 17 Min.</span></div>
@@ -533,7 +530,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/dieter-und-die-brotdose/">
+    <a class="story-card" href="/geschichten/dieter-und-die-brotdose/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/dieter-hero.webp" alt="Dieter und Emre teilen ihren Eintopf an der Holzwerkbank" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Treue</span><span class="meta-txt">26. Nov. · 17 Min.</span></div>
@@ -542,7 +539,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/julia-und-die-scheidungsmappe/">
+    <a class="story-card" href="/geschichten/julia-und-die-scheidungsmappe/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/julia-hero.webp" alt="Julia mit Baby Leo – der Ehering liegt auf der Bettdecke" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Stärke</span><span class="meta-txt">26. Nov. · 18 Min.</span></div>
@@ -551,7 +548,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/sabine-und-die-leuchtschuhe/">
+    <a class="story-card" href="/geschichten/sabine-und-die-leuchtschuhe/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/sabine-hero.webp" alt="Sabine kniet erschöpft auf dem Boden der Villa Albrecht" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">25. Nov. · 17 Min.</span></div>
@@ -560,7 +557,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/helga-und-die-kuechenfliesen/">
+    <a class="story-card" href="/geschichten/helga-und-die-kuechenfliesen/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/helga-hero.webp" alt="Helga Brandt sitzt auf den Küchenfliesen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">25. Nov. · 17 Min.</span></div>
@@ -569,7 +566,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/herr-falk-und-die-gaertnerin/">
+    <a class="story-card" href="/geschichten/herr-falk-und-die-gaertnerin/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/falk-hero.webp" alt="Herr Falk auf dem Bergbauernhof" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">25. Nov. · 17 Min.</span></div>
@@ -578,7 +575,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-bettler-am-hafenfenster/">
+    <a class="story-card" href="/geschichten/der-bettler-am-hafenfenster/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/bettler-hero.webp" alt="Der alte Mann im Restaurant Elbkrone" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Wunder</span><span class="meta-txt">25. Nov. · 18 Min.</span></div>
@@ -587,7 +584,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-schuhputzer-am-bahnhof/">
+    <a class="story-card" href="/geschichten/der-schuhputzer-am-bahnhof/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/schuhputzer-hero.webp" alt="Katharina erkennt den Schuhputzer vor dem Bahnhof" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Liebe</span><span class="meta-txt">25. Nov. · 18 Min.</span></div>
@@ -596,7 +593,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/walter-und-die-grosse-tuer/">
+    <a class="story-card" href="/geschichten/walter-und-die-grosse-tuer/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/walter-hero.webp" alt="Walter vor dem Backsteinhaus mit der drei Meter hohen Tür" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Treue</span><span class="meta-txt">25. Nov. · 17 Min.</span></div>
@@ -605,7 +602,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/hannah-und-der-vater/">
+    <a class="story-card" href="/geschichten/hannah-und-der-vater/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/richterin-hero.webp" alt="Hannah und ihr Vater Jakob" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">24. Nov. · 18 Min.</span></div>
@@ -614,7 +611,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/ingrid-und-der-notruf/">
+    <a class="story-card" href="/geschichten/ingrid-und-der-notruf/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/currywurst-hero.webp" alt="Ingrid telefoniert während der Eindringling hinter ihr steht" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Mut</span><span class="meta-txt">24. Nov. · 16 Min.</span></div>
@@ -623,7 +620,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/frau-winter-und-der-schluessel/">
+    <a class="story-card" href="/geschichten/frau-winter-und-der-schluessel/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/winter-hero.webp" alt="Frau Winter vor der Backsteinvilla" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">24. Nov. · 17 Min.</span></div>
@@ -632,7 +629,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/samira-und-die-alte-akte/">
+    <a class="story-card" href="/geschichten/samira-und-die-alte-akte/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/archiv-hero.webp" alt="Samira und Freunde im Kellerarchiv" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Mut</span><span class="meta-txt">24. Nov. · 18 Min.</span></div>
@@ -641,7 +638,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-vater-und-der-anwalt/">
+    <a class="story-card" href="/geschichten/der-vater-und-der-anwalt/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/neujahr-hero.webp" alt="Richard Falk mit seinem Anwalt vor der Villa" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">24. Nov. · 17 Min.</span></div>
@@ -650,7 +647,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/das-versteckte-smartphone/">
+    <a class="story-card" href="/geschichten/das-versteckte-smartphone/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/smartphone-hero.webp" alt="Daniel vor dem Haus seiner Mutter" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">24. Nov. · 16 Min.</span></div>
@@ -659,7 +656,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/naomi-und-das-autohaus/">
+    <a class="story-card" href="/geschichten/naomi-und-das-autohaus/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/naomi-hero.webp" alt="Naomi vor dem Autohaus" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">24. Nov. · 14 Min.</span></div>
@@ -668,7 +665,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-junge-mit-dem-essen/">
+    <a class="story-card" href="/geschichten/der-junge-mit-dem-essen/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/junge-hero.webp" alt="Ein Junge mit Essen für seine Mutter" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">24. Nov. · 14 Min.</span></div>
@@ -677,7 +674,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/die-alte-schachtel/">
+    <a class="story-card" href="/geschichten/die-alte-schachtel/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/schachtel-hero.webp" alt="Stefan und Clara mit der alten Schachtel" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">23. Nov. · 14 Min.</span></div>
@@ -686,7 +683,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/die-reise-die-alles-zeigte/">
+    <a class="story-card" href="/geschichten/die-reise-die-alles-zeigte/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/reise-hero.webp" alt="Lena und Ben allein am See" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">23. Nov. · 15 Min.</span></div>
@@ -695,7 +692,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/das-fahrrad-seines-vaters/">
+    <a class="story-card" href="/geschichten/das-fahrrad-seines-vaters/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/fahrrad-hero.webp" alt="Luca mit dem Fahrrad seines Vaters" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">23. Nov. · 13 Min.</span></div>
@@ -704,7 +701,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/die-wahrheit-ueber-helene/">
+    <a class="story-card" href="/geschichten/die-wahrheit-ueber-helene/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/helene-hero.webp" alt="Sophie mit Brief" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">23. Nov. · 14 Min.</span></div>
@@ -713,7 +710,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/drei-soehne-eine-chance/">
+    <a class="story-card" href="/geschichten/drei-soehne-eine-chance/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/soehne-hero.webp" alt="Drei Söhne" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Schicksal</span><span class="meta-txt">23. Nov. · 14 Min.</span></div>
@@ -722,7 +719,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/der-hund-der-nicht-log/">
+    <a class="story-card" href="/geschichten/der-hund-der-nicht-log/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/hund-autobahn.webp" alt="Polizei Einsatz" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Schicksal</span><span class="meta-txt">23. Nov. · 15 Min.</span></div>
@@ -731,7 +728,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/das-papier-das-alles-veraenderte/">
+    <a class="story-card" href="/geschichten/das-papier-das-alles-veraenderte/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/papier-hero.webp" alt="Finn mit dem Schuldschein" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">23. Nov. · 14 Min.</span></div>
@@ -740,7 +737,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/geld-kauft-keinen-charakter/">
+    <a class="story-card" href="/geschichten/geld-kauft-keinen-charakter/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/paket-hero.webp" alt="Paketbote im Luxushotel" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">22. Nov. · 13 Min.</span></div>
@@ -749,7 +746,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/das-maedchen-das-niemand-sehen-wollte/">
+    <a class="story-card" href="/geschichten/das-maedchen-das-niemand-sehen-wollte/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/maedchen-hero.webp" alt="Das Mädchen" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">22. Nov. · 15 Min.</span></div>
@@ -758,7 +755,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/die-mutter-des-direktors/">
+    <a class="story-card" href="/geschichten/die-mutter-des-direktors/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/direktor-hero.webp" alt="Die Mutter des Direktors" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">22. Nov. · 14 Min.</span></div>
@@ -767,7 +764,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/das-brot-und-die-wahrheit/">
+    <a class="story-card" href="/geschichten/das-brot-und-die-wahrheit/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/brot-hero.webp" alt="Das Brot" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">22. Nov. · 12 Min.</span></div>
@@ -776,7 +773,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/die-hochzeit-der-rache/">
+    <a class="story-card" href="/geschichten/die-hochzeit-der-rache/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/hochzeit-hero.webp" alt="Die Hochzeit der Rache" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">22. Nov. · 15 Min.</span></div>
@@ -785,7 +782,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/die-nacht-die-alles-veraenderte/">
+    <a class="story-card" href="/geschichten/die-nacht-die-alles-veraenderte/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/nacht-hero.webp" alt="Die Nacht" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Herz</span><span class="meta-txt">22. Nov. · 14 Min.</span></div>
@@ -794,7 +791,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/urteile-niemals-nach-kleidung/">
+    <a class="story-card" href="/geschichten/urteile-niemals-nach-kleidung/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/kleidung-hero.webp" alt="Kleidung" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">22. Nov. · 13 Min.</span></div>
@@ -803,7 +800,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/das-karma-schlaegt-zurueck/">
+    <a class="story-card" href="/geschichten/das-karma-schlaegt-zurueck/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/karma-hero.webp" alt="Karma" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Karma</span><span class="meta-txt">22. Nov. · 10 Min.</span></div>
@@ -812,7 +809,7 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
         <span class="card-read">Artikel lesen</span>
       </div>
     </a>
-    <a class="story-card" data-lang="de" href="/geschichten/hochmut-kommt-vor-dem-fall/">
+    <a class="story-card" href="/geschichten/hochmut-kommt-vor-dem-fall/">
       <div class="card-thumb" style="overflow:hidden;padding:0;"><img src="/assets/images/hochmut-hero.webp" alt="Hochmut" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <div class="card-body">
         <div class="card-meta-row"><span class="badge">Schicksal</span><span class="meta-txt">21. Nov. · 12 Min.</span></div>
@@ -853,18 +850,3 @@ description: HerzWelt – Vollständige deutsche Geschichten über Liebe, Schick
 </div>
 </div>
 
-<script>
-function filterLang(lang, btn) {
-  document.querySelectorAll('.lang-tab').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.story-card[data-lang]').forEach(card => {
-    if (lang === 'all' || card.dataset.lang === lang) {
-      card.classList.remove('hidden');
-    } else {
-      card.classList.add('hidden');
-    }
-  });
-  const titles = {all:'Alle Geschichten', de:'🇩🇪 Deutsche Geschichten', es:'🇪🇸 Historias en Español'};
-  document.getElementById('section-title').textContent = titles[lang];
-}
-</script>
